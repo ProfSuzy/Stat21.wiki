@@ -43,11 +43,11 @@
 
 - Understanding the Coefficient of Determination [week9part3]
 
-- [Simulation Study about Confidence Intervals]((https://profsuzy.github.io/Stat21/week10-part1.html#1))  
+- [Simulation Study about Confidence Intervals](https://profsuzy.github.io/Stat21/week10-part1.html#1)  
 
 # 4th Topic: MLR
 
-- [MLR Intro]((https://profsuzy.github.io/Stat21/week11-part1.html#1) 
+- [MLR Intro](https://profsuzy.github.io/Stat21/week11-part1.html#1) 
 
 - MLR Example [week11part2]
 
