@@ -49,7 +49,7 @@
 
 - [MLR Intro](https://profsuzy.github.io/Stat21/week11-part1.html#1) 
 
-- [MLR Example](https://github.com/ProfSuzy/Stat21/blob/main/week11-part2.html) 
+- [MLR Example](https://profsuzy.github.io/Stat21/week11-part2.html#1) 
 
 - Adjusted R-squared for MLR [Week11part3]
 
