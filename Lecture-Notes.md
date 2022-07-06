@@ -1,26 +1,6 @@
 # 1st Topic: Review material
 
-## During class
-
-- Introduction Part 1 [Class2]
-
-- Introduction Part 2 [Class3]
-
-- Introduction Part 3 [Class4]
-
-- Review Part 1 [Class5]
-
-- Review Part 2 [Class6]
-
-- Review Part 3 [Class7]
-
-- Review Part 4 [Class8]
-
-- Using R to import data [Class9] 
-
-## Outside of class 
-
-- Normal RVs [Review-part1] <----- [RENAME]
+- [Normal Random Variables](https://profsuzy.github.io/Stat21/Review-part1.html#1) 
 
 - CLT and Sampling Distributions [Class2part2]
 
@@ -39,19 +19,7 @@
 - More Chi-squared Procedures [week5part1] 
 
 
-# 2nd Topic: ANOVA
-
-## During class
-
-- Part 1 [Class10] 
-
-- Part 2 [Class11]
-
-- Part 3 [Class12] 
-
-- Part 4 [Class13] 
-
-## Outside of class 
+# 2nd Topic: ANOVA and Learning R 
 
 - Data Manipulation in the Tidyverse [week5part2]
 
@@ -67,18 +35,6 @@
 
 # 3rd Topic: SLR 
 
-## During class
-
-- Part 1 [Class14]
-
-- Part 2 [Class15]
-
-- Part 3 [Class16]
-
-- Part 4 [Class18]
-
-## Outside of class 
-
 - SLR Intro [week8part2]
 
 - Inference with SLR Models [week9part1]
@@ -90,22 +46,6 @@
 - Simulation Study about Confidence Intervals [week10part1]
 
 # 4th Topic: MLR
-
-## During class
-
-- Part 1 [Class19]  
-
-- Part 2 [Class20]
-
-- Part 3 [Class21]
-
-- Part 4 [Class22]
-
-- Part 5 [Class23] 
-
-- Part 6 [Class24]
-
-## Outside of class 
 
 - MLR Intro [week11part1] 
 
