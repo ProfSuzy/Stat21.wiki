@@ -2,9 +2,9 @@
 
 - [Normal Random Variables](https://profsuzy.github.io/Stat21/Review-part1.html#1) 
 
-- CLT and Sampling Distributions [Class2part2]
+- [CLT and Sampling Distributions](https://profsuzy.github.io/Stat21/class2-part2.html#1) 
 
-- Single Population Proportion [Class2part3]
+- [Single Population Proportion](https://profsuzy.github.io/Stat21/class2-part3.html#1)
 
 - Difference of Two Population Proportions [week2bonus] [week3part0]
 
