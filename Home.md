@@ -7,7 +7,7 @@ Note, figures are required to render most of the Rmd files.
 
 - Calendar/Topics Map
 
-- Lecture Notes 
+- [Lecture Notes](https://github.com/ProfSuzy/Stat21/wiki/Lecture-Notes) 
 
 - In-class Worksheets
 
