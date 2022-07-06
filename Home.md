@@ -2,8 +2,6 @@
 
 Here you can find the personalized material I use in class including lecture slides, worksheets, handouts, and more. 
 
-Note, figures are required to render most of the Rmd files. 
-
 
 - Calendar/Topics Map
 
