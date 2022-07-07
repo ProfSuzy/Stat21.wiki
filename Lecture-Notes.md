@@ -10,13 +10,13 @@
 
 - [Single Population Mean](https://profsuzy.github.io/Stat21/week3-part1.html#1) 
 
-- Difference of Two Population Means [week3part2] [week3part3] 
+- Difference of Two Population Means [Part A](https://profsuzy.github.io/Stat21/week3-part2.html#1) [Part B](https://profsuzy.github.io/Stat21/week3-part3.html#1) 
 
-- Probability and Conditional Probability [week4part1]
+- [Probability and Conditional Probability](https://profsuzy.github.io/Stat21/week4-part1.html#1)   
 
-- Chi-squared Goodness of Fit [week4part2]
+- [Chi-squared Goodness of Fit](https://profsuzy.github.io/Stat21/week4-part2.html#1)   
 
-- More Chi-squared Procedures [week5part1] 
+- [More Chi-squared Procedures](https://profsuzy.github.io/Stat21/week5-part1.html#1)   
 
 
 # 2nd Topic: ANOVA and Learning R 
