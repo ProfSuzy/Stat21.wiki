@@ -6,9 +6,9 @@
 
 - [Single Population Proportion](https://profsuzy.github.io/Stat21/class2-part3.html#1)
 
-- Difference of Two Population Proportions [week2bonus] [week3part0]
+- Difference of Two Population Proportions [Part A](https://profsuzy.github.io/Stat21/week2-bonus-video.html#1) [Part B](https://profsuzy.github.io/Stat21/week3-part0.html#1)  [week2bonus] [week3part0]
 
-- Single Population Mean [week3part1]
+- [Single Population Mean](https://profsuzy.github.io/Stat21/week3-part1.html#1) 
 
 - Difference of Two Population Means [week3part2] [week3part3] 
 
