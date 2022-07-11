@@ -25,11 +25,9 @@
 
 - [Factors in R](https://profsuzy.github.io/Stat21/week5-part3.html#1)  
 
-- [Quantiles and Normality](https://profsuzy.github.io/Stat21/week6-part1.html#1) [week6part1]
+- [Quantiles and Normality](https://profsuzy.github.io/Stat21/week6-part1.html#1)  
 
-- [ANOVA Intro](https://profsuzy.github.io/Stat21/week6-part2.html#1) [week6part2]
-
-- [ANOVA Assumptions](https://profsuzy.github.io/Stat21/week6-part3.html#1) [week6part3]
+- [ANOVA Intro](https://profsuzy.github.io/Stat21/week6-part2.html#1) 
 
 - [Simpson's Paradox](https://profsuzy.github.io/Stat21/week8-part1.html#1) [week8part1]
 
