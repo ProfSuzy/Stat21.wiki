@@ -29,17 +29,17 @@
 
 - [ANOVA Intro](https://profsuzy.github.io/Stat21/week6-part2.html#1) 
 
-- [Simpson's Paradox](https://profsuzy.github.io/Stat21/week8-part1.html#1) [week8part1]
+- [Simpson's Paradox](https://profsuzy.github.io/Stat21/week8-part1.html#1)  
 
 # 3rd Topic: SLR 
 
-- [SLR Intro](https://profsuzy.github.io/Stat21/week8-part2.html#1) [week8part2]
+- [SLR Intro](https://profsuzy.github.io/Stat21/week8-part2.html#1)  
 
-- [Inference with SLR Models](https://profsuzy.github.io/Stat21/week9-part1.html#1) [week9part1]
+- [Inference with SLR Models](https://profsuzy.github.io/Stat21/week9-part1.html#1)  
 
-- [Estimating the Error Variance](https://profsuzy.github.io/Stat21/week9-part2.html#1) [week9part2]
+- [Estimating the Error Variance](https://profsuzy.github.io/Stat21/week9-part2.html#1)  
 
-- [Understanding the Coefficient of Determination](https://profsuzy.github.io/Stat21/week9-part3.html#1) [week9part3]
+- [Understanding the Coefficient of Determination](https://profsuzy.github.io/Stat21/week9-part3.html#1) 
 
 - [Simulation Study about Confidence Intervals](https://profsuzy.github.io/Stat21/week10-part1.html#1)  
 
