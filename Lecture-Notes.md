@@ -49,12 +49,12 @@
 
 - [MLR Example](https://profsuzy.github.io/Stat21/week11-part2.html#1) 
 
-- [Adjusted R-squared for MLR](https://profsuzy.github.io/Stat21/week11-part3.html#1) [Week11part3]
+- [Adjusted R-squared for MLR](https://profsuzy.github.io/Stat21/week11-part3.html#1)  
 
-- [MLR with Categorical Predictors](https://profsuzy.github.io/Stat21/week11-part4.html#1) [Week11part4]
+- [MLR with Categorical Predictors](https://profsuzy.github.io/Stat21/week11-part4.html#1)  
 
-- [Defining and Interpreting Interaction Terms](https://profsuzy.github.io/Stat21/week12-part1.html#1) [week12part1]
+- [Defining and Interpreting Interaction Terms](https://profsuzy.github.io/Stat21/week12-part1.html#1)  
 
-- [Defining and Detecting Multicollinearity](https://profsuzy.github.io/Stat21/week12-part2.html#1) [week12part2] 
+- [Defining and Detecting Multicollinearity](https://profsuzy.github.io/Stat21/week12-part2.html#1)  
 
-- [Residual Analysis](https://profsuzy.github.io/Stat21/week12-part3.html#1) [week12part3]
+- [Residual Analysis](https://profsuzy.github.io/Stat21/week12-part3.html#1)  
