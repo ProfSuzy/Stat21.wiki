@@ -4,7 +4,7 @@
 
 - [CLT and Sampling Distributions](https://profsuzy.github.io/Stat21/class2-part2.html#1) 
 
-- [Single Population Proportion](https://profsuzy.github.io/Stat21/class2-part3.html#1)
+- [Link1](https://profsuzy.github.io/Stat21/class2-part3.html#1)
 
 - Difference of Two Population Proportions [Part A](https://profsuzy.github.io/Stat21/week2-bonus-video.html#1) [Part B](https://profsuzy.github.io/Stat21/week3-part0.html#1)  
 
